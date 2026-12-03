@@ -1,0 +1,149 @@
+body {
+    background-color: #FAFBF9;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    /*padding: 10px 20px;*/
+    min-height: 100vh;
+    background-color: #EBF2EE;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border: 2px solid #EBF2EE
+}
+
+.top {
+    padding: 0 80px 30px;
+    background-color: #061610;
+    color: rgb(223, 237, 229);
+}
+
+h3 {
+    margin: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+img {
+    width: 200px;
+    height: 90px;
+    border-radius: 8px;
+}
+
+a {
+    text-decoration: none;
+    color: #75b89f;
+    font-weight: 500;
+}
+
+.sub-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-sub {
+    flex-basis: 300px;
+}
+
+.sub-header p {
+    font-size: 10px;
+}
+
+button {
+    background-color: #1F4E3D;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-family: inherit;
+    font-weight: 400;
+    color: rgb(223, 237, 229);
+}
+
+.first-mid {
+    padding: 10px 80px;
+    background-color: #D5E2DA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    gap: 10px;
+    color: #061610;
+}
+
+.first-mid img {
+    width: 90px;
+    border-radius: 10px;
+   
+}
+
+.mid-img {
+    display: flex;
+    gap: 10px;
+}
+
+.mid-img div {
+    text-align: center;
+}
+.footer {
+    display: flex;
+    background-color: #061610;
+    color: rgb(223, 237, 229);
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    padding: 16px;
+    margin-top: auto;
+}
+.second-mid {
+    padding: 30px 100px;
+    background-color: rgb(115, 119, 108);
+    color: rgb(223, 237, 229);
+    font-weight: 100;
+}
+
+span {
+    display: block;
+    font-size: 12px;
+    text-align: end;
+    font-style: italic;
+}
+
+.third-mid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D5E2DA;
+    padding: 30px 80px;
+    
+}
+
+.inner {
+    display: flex;
+    gap: 30px;
+    background-color:  #061610;
+    padding: 20px 60px;
+    border-radius: 10px;
+    color: rgb(215, 238, 225);
+}
+
+.inner h6,
+.inner p {
+    margin:0;
+    font-size: 12px;
+}
